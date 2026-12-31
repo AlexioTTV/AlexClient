@@ -1,5 +1,6 @@
 # AlexClient
 Minecraft...
+How 
 To download:
 1. Click the 1 on Releases
 2. Click on client
